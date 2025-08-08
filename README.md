@@ -39,3 +39,6 @@ Um portfólio moderno e responsivo desenvolvido com React e Tailwind CSS, aprese
 - Formulário funcional de contato
 - Informações de contato
 - Validação de campos
+
+- ### Contato
+<a href="https://www.linkedin.com/in/arthur-lima-027581326/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
