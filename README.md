@@ -7,16 +7,16 @@ Um portfólio moderno e responsivo desenvolvido com React e Tailwind CSS, aprese
 
 -  **Design Responsivo** - Funciona perfeitamente em desktop, tablet e mobile
 -  **Animações Fluidas** - Transições e animações CSS personalizadas
--  **Interface Moderna** - Design clean com gradientes e efeitos glassmorphism
+-  **Interface Moderna** - Design clean com gradientes e efeitos glassmorphism 
 -  **Navegação Suave** - Scroll suave entre seções
 -  **Formulário de Contato** - Sistema de contato funcional
 -  **Performance Otimizada** - Carregamento rápido e otimizado
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **React 19.1.1** - Biblioteca JavaScript para interfaces
-- **Tailwind CSS 3.3.0** - Framework CSS utilitário
-- **PostCSS** - Ferramenta para transformar CSS
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![React](https://img.shields.io/badge/React-0067C2?style=flat&logo=react&logoColor=blue)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 
 ## 🎨 Seções do Site
 
