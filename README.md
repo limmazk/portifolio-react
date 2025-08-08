@@ -1,6 +1,6 @@
 #  Creative Portfolio
 
-Fiz esse projeto para testar meus conhecimentos em React e Tailwind Css,<br>ultimamente estava estudando sobre essa biblioteca do JS e esse framework do css, então decidi colocar em prática
+Fiz esse projeto para testar meus conhecimentos em React e Tailwind Css.<br>Ultimamente estava estudando sobre essa biblioteca do JS e esse framework do css, então decidi colocar em prática
 Um portfólio moderno e responsivo desenvolvido com React e Tailwind CSS, apresentando animações suaves e design elegante.
 
 ## ✨ Funcionalidades
